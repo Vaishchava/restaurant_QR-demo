@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #faf6f0;
+  --color-surface: #ffffff;
+  --color-surface-warm: #f3ece2;
+  --color-border-warm: #e4d8c8;
+  --color-ink: #1f1915;
+  --color-ink-muted: #5b4f45;
+  --color-brand: #b84a14;
+  --color-brand-dark: #94390d;
+  --color-brand-soft: #faeae0;
+  --color-veg: #15803d;
+  --color-nonveg: #b91c1c;
+  --font-sans: var(--font-jakarta), var(--font-devanagari), system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  background-color: #faf6f0;
+  color: #1f1915;
+}
+
+body {
+  font-family: var(--font-jakarta), var(--font-devanagari), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Clean horizontal category scrolling on narrow phones */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  html,
+  body {
+    background-color: #ffffff !important;
+  }
+}
